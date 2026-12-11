@@ -3,11 +3,6 @@
   <img src="./assets/banner-terminal.svg" width="100%" alt="macOS terminal typing a C program that prints Women in STEM!"/>
 </p>
 
-<!-- Profile image: replace the link with a direct image link (ending in .png or .jpg) if you want a different photo -->
-<p align="center">
-  <img src="https://github.com/nethuli-dev.png?size=300" width="150" alt="Nethuli Dhanapala"/>
-</p>
-
 <h2 align="center">Hi 👋, I'm Nethuli</h2>
 
 <h4 align="center">AI Engineer &amp; Full-Stack Developer</h4>
@@ -18,7 +13,7 @@
 
 <h2 align="center">🚀 About Me</h2>
 
-<img src="./assets/about-pixel.svg" align="right" width="300" alt="Pixel-art portrait"/>
+<img src="./assets/profile-pixel.png" align="right" width="170" alt="Pixel-art portrait of Nethuli"/>
 
 So here's the deal 🧠 I'm a third-year BSc (Hons) Information Technology undergrad at SLIIT, specialising in Artificial Intelligence, and I'm passionate about building intelligent systems that combine AI, machine learning and modern software engineering.
 
@@ -42,15 +37,15 @@ Deep into AI research and engineering, open-source collaboration, and solving re
 
 <h2 align="center">💻 Tech Stack</h2>
 
-<p align="center"><b>🤖 Artificial Intelligence &amp; Machine Learning</b><br/><br/><img src="./assets/stack-ai-ml.svg" alt="Python, PyTorch, TensorFlow, Scikit-learn, Pandas, NumPy, Matplotlib, OpenCV, Jupyter, Google Colab"/></p>
+<p align="center"><b>🤖 Artificial Intelligence &amp; Machine Learning</b><br/><br/><img src="./assets/stack-ai-ml.svg" alt="Python, PyTorch, TensorFlow, Scikit-learn, Pandas, NumPy, Matplotlib, Jupyter, Google Colab"/></p>
 
-<p align="center"><b>🧠 Generative AI &amp; LLM Engineering</b><br/><br/><img src="./assets/stack-genai.svg" alt="OpenAI API, LangChain, LangGraph, Groq, Hugging Face, Ollama, RAG, AI Agents, Prompt Engineering, ChromaDB, Pinecone, FAISS, Microsoft Foundry"/></p>
+<p align="center"><b>🧠 Generative AI &amp; LLM Engineering</b><br/><br/><img src="./assets/stack-genai.svg" alt="OpenAI API, LangChain, LangGraph, Groq, Hugging Face, RAG, AI Agents, Prompt Engineering, ChromaDB, Microsoft Foundry"/></p>
 
 <p align="center"><b>💻 Frontend Development</b><br/><br/><img src="./assets/stack-frontend.svg" alt="React, React Router, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Vite, Flutter"/></p>
 
 <p align="center"><b>⚙️ Backend Development</b><br/><br/><img src="./assets/stack-backend.svg" alt="Node.js, Express.js, FastAPI, Fastify, REST API, JWT Authentication"/></p>
 
-<p align="center"><b>🗄️ Databases &amp; ORM</b><br/><br/><img src="./assets/stack-databases.svg" alt="PostgreSQL, MongoDB, MySQL, Prisma ORM, Mongoose"/></p>
+<p align="center"><b>🗄️ Databases &amp; ORM</b><br/><br/><img src="./assets/stack-databases.svg" alt="PostgreSQL, MongoDB, MySQL, Prisma ORM"/></p>
 
 <p align="center"><b>☁️ Cloud &amp; Deployment</b><br/><br/><img src="./assets/stack-cloud.svg" alt="Vercel, Render, Google Cloud, Microsoft Azure"/></p>
 
@@ -72,9 +67,10 @@ Deep into AI research and engineering, open-source collaboration, and solving re
 
 <h2 align="center">📊 GitHub Stats</h2>
 
+<!-- Live cards: built from the GitHub API by .github/workflows/profile-cards.yml (every 4 hours and on every push) -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nethuli-dev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF" height="165" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nethuli-dev&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=C9D1D9" height="165" alt="Top languages"/>
+  <img src="https://raw.githubusercontent.com/nethuli-dev/nethuli-dev/output/github-stats.svg" height="180" alt="GitHub stats"/>
+  <img src="https://raw.githubusercontent.com/nethuli-dev/nethuli-dev/output/top-langs.svg" height="180" alt="Most used languages"/>
 </p>
 
 <p align="center">
@@ -84,12 +80,12 @@ Deep into AI research and engineering, open-source collaboration, and solving re
 <h2 align="center">📈 Activity Graph</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nethuli-dev&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=E6EDF3&area=true&area_color=58A6FF&hide_border=true&radius=6" width="100%" alt="Activity graph"/>
+  <img src="https://raw.githubusercontent.com/nethuli-dev/nethuli-dev/output/activity-graph.svg" width="100%" alt="Contribution activity graph"/>
 </p>
 
 <h2 align="center">⌘ Commit Activity</h2>
 
-<!-- Pac-Man graph: made by .github/workflows/pacman.yml (run it once from the Actions tab) -->
+<!-- Pac-Man graph: made by .github/workflows/profile-cards.yml -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nethuli-dev/nethuli-dev/output/pacman-contribution-graph-dark.svg"/>

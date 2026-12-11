@@ -1,0 +1,49 @@
+# Builds the live profile cards and publishes them to the "output" branch:
+#   - github-stats.svg, top-langs.svg, activity-graph.svg  (tools/github_stats.mjs, from the GitHub API)
+#   - pacman-contribution-graph*.svg                      (Commit Activity)
+# Repo Settings → Actions → General → Workflow permissions → "Read and write permissions".
+# Optional: add a METRICS_TOKEN secret (classic PAT with read:user + repo) to count private contributions too.
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "0 */4 * * *"    # every 4 hours
+  workflow_dispatch:          # run it manually from the Actions tab
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generate Pac-Man contribution graph
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+
+      - name: Generate GitHub Stats, Top Languages and Activity Graph
+        run: node tools/github_stats.mjs dist ${{ github.repository_owner }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Push to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

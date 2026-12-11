@@ -78,13 +78,13 @@ CATS = [
  ("ai-ml", "Artificial Intelligence & Machine Learning", [
    I("Python", "dev", "python"), I("PyTorch", "dev", "pytorch"), I("TensorFlow", "dev", "tensorflow"),
    I("Scikit-learn", "dev", "scikitlearn"), I("Pandas", "si", "pandas", "#E70488"), I("NumPy", "dev", "numpy"),
-   I("Matplotlib", "dev", "matplotlib"), I("OpenCV", "dev", "opencv"), I("Jupyter", "dev", "jupyter"),
+   I("Matplotlib", "dev", "matplotlib"), I("Jupyter", "dev", "jupyter"),
    I("Colab", "dev", "googlecolab")]),
  ("genai", "Generative AI & LLM Engineering", [
    I("OpenAI API", "g", "spark", "#10A37F"), I("LangChain", "si", "langchain", "#1C9C8C"), I("LangGraph", "si", "langgraph", "#9F7AEA"),
-   I("Groq", "g", "bolt", "#F55036"), I("Hugging Face", "dev", "huggingface"), I("Ollama", "si", "ollama"),
+   I("Groq", "g", "bolt", "#F55036"), I("Hugging Face", "dev", "huggingface"),
    I("RAG", "g", "rag", "#00F7FF"), I("AI Agents", "g", "agent", "#A78BFA"), I("Prompt Eng.", "g", "prompt", "#58A6FF"),
-   I("ChromaDB", "g", "vec", "#FFDE2D"), I("Pinecone", "g", "vec", "#3FB950"), I("FAISS", "g", "vec", "#4C8BF5"),
+   I("ChromaDB", "g", "vec", "#FFDE2D"),
    I("MS Foundry", "g", "foundry", "#3B9CFF", tag="learning")]),
  ("frontend", "Frontend Development", [
    I("React", "dev", "react"), I("React Router", "si", "reactrouter", "#F44250"), I("TypeScript", "dev", "typescript"),
@@ -95,7 +95,7 @@ CATS = [
    I("Fastify", "si", "fastify"), I("REST API", "g", "rest", "#58A6FF"), I("JWT Auth", "dev", "jwt")]),
  ("databases", "Databases & ORM", [
    I("PostgreSQL", "dev", "postgresql"), I("MongoDB", "dev", "mongodb"), I("MySQL", "si", "mysql", "#5D9BC9"),
-   I("Prisma", "si", "prisma"), I("Mongoose", "si", "mongoose", "#D24C4C")]),
+   I("Prisma", "si", "prisma")]),
  ("cloud", "Cloud & Deployment", [
    I("Vercel", "si", "vercel"), I("Render", "si", "render"), I("Google Cloud", "dev", "googlecloud"),
    I("Azure", "dev", "azure", tag="learning")]),
