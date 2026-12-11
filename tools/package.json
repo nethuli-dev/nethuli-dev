@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "description": "Icon sources for build_stack.py",
+  "dependencies": {
+    "devicon": "^2.18.0",
+    "simple-icons": "^16.40.0"
+  }
+}
