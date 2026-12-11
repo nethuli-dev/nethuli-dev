@@ -15,24 +15,27 @@
 
 <img src="./assets/profile-pixel.png" align="right" width="170" alt="Pixel-art portrait of Nethuli"/>
 
-So here's the deal 🧠 I'm a third-year BSc (Hons) Information Technology undergrad at SLIIT, specialising in Artificial Intelligence, and I'm passionate about building intelligent systems that combine AI, machine learning and modern software engineering.
+So here's the deal 👋 I'm **Nethuli Dhanapala**, a third-year **BSc (Hons) Information Technology** undergraduate at **SLIIT**, specialising in **Artificial Intelligence**. I'm passionate about building intelligent systems that combine AI, machine learning, and modern software engineering to solve real-world problems.
 
-I blend LLMs, RAG pipelines and full-stack engineering into real, working products. Right now that's **SafeLanka-AI**, an AI-powered disaster preparedness assistant for Sri Lanka that gives citation-based, knowledge-grounded answers when they matter most.
+I enjoy turning ideas into real projects, exploring emerging technologies, and continuously learning about the latest advancements in AI and software engineering. Whether it's experimenting with LLMs, AI Agents, RAG, full-stack development, or cloud technologies, I'm always excited to build, learn, and improve with every project.
 
-My days basically go: read a paper → build a prototype → break it → fix it → tell my model "one last test" → somehow run 50 more.
+My dream is to become an **AI Engineer and Researcher**, contribute to cutting-edge AI innovations, pursue a fully funded master's degree, and develop technology that creates a meaningful impact on people's lives.
 
-Deep into AI research and engineering, open-source collaboration, and solving real-world problems with technology. Open to internships, research opportunities and master's programmes.
+My days usually go like this: learn something new → build a project → break it → fix it → discover an even better way to build it → repeat. 🚀
+
+Always open to collaborating on AI, machine learning, open-source projects, research opportunities, and innovative software that makes a difference.
+
+**Fun fact:** I always tell myself, *"I'll stop after one more feature,"* but somehow that feature turns into an entirely new project. 🤖
 
 <br clear="right"/>
 
 <h2 align="center">🤝 Connect</h2>
 
-<!-- Replace your-portfolio-link.com with your real portfolio link -->
 <p align="center">
-  <a href="https://linkedin.com/in/nethuli-dhanapala-b84b69385"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/nethuli-dev"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="mailto:natharadhanapala@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="https://www.linkedin.com/in/nethuli-dhanapala-b84b69385/" target="_blank" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/nethuli-dev" target="_blank" title="GitHub"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://nethuli-dev.vercel.app" target="_blank" title="Portfolio"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:natharadhanapala@gmail.com" title="natharadhanapala@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </p>
 
 <h2 align="center">💻 Tech Stack</h2>
